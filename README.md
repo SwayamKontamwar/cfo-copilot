@@ -1,70 +1,60 @@
-# Getting Started with Create React App
+# CFO Copilot
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An AI-powered Streamlit app for CFOs to ask questions about monthly financials and get instant answers with charts, powered by Python and Plotly.
 
-## Available Scripts
+## Features
+- Chat interface for finance questions (e.g., "What was June 2025 revenue vs budget in USD?")
+- Board-ready answers and interactive charts
+- Supports: Revenue vs Budget, Gross Margin %, Opex breakdown, EBITDA, Cash runway
+- Uses sample CSVs in `fixtures/`
 
-In the project directory, you can run:
+## Setup
+1. **Clone the repo:**
+   ```sh
+   git clone <your-repo-url>
+   cd <repo-folder>
+   ```
+2. **Install dependencies:**
+   ```sh
+   pip install -r requirements.txt
+   ```
 
-### `npm start`
+## Running the App
+```sh
+streamlit run app.py
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Running Tests
+```sh
+pytest
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Example Questions
+- What was June 2025 revenue vs budget in USD?
+- Show Gross Margin % trend for the last 3 months.
+- Break down Opex by category for June 2025.
+- What is our cash runway right now?
 
-### `npm test`
+## File Structure
+- `app.py` — Streamlit app
+- `agent/` — Agent logic (intent classification, data tools)
+- `fixtures/` — Sample CSVs
+- `tests/` — Pytest tests
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## How to push your code to GitHub
 
-### `npm run build`
+1. Open a terminal in your project root directory.
+2. Run the following commands:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```sh
+git init
+git remote add origin https://github.com/SwayamKontamwar/cfo-copilot.git
+git add .
+git commit -m "Initial commit: CFO Copilot Streamlit app"
+git branch -M main
+git push -u origin main
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. Refresh your GitHub repo page to see your files online.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
